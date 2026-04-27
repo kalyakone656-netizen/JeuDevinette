@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        int nombreSecret = (int)(Math.random() * 100) + 1;
+
+        System.out.println("Le jeu a commencé !");
+        System.out.println("Devine un nombre entre 1 et 100");
+
+    }
+}
