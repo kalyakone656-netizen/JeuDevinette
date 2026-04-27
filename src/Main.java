@@ -8,7 +8,8 @@ public class Main {
         System.out.println("Le jeu a commencé !");
         System.out.println("Devine un nombre entre 1 et 100");
         while(true) {
-
+            System.out.print("Entre un nombre : ");
+            int choix = sc.nextInt();
         }
     }
 }
