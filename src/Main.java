@@ -10,6 +10,13 @@ public class Main {
         while(true) {
             System.out.print("Entre un nombre : ");
             int choix = sc.nextInt();
+            if(choix > nombreSecret) {
+                System.out.println("superieur");
+            } else if(choix < nombreSecret) {
+                System.out.println("inferieur");
+            }
+
+        }
         }
     }
 }
