@@ -24,6 +24,9 @@ public class Main {
             while(essais < 10) {
                 essais++;
             }
+            if(essais == 10) {
+                System.out.println("Tu as perdu !");
+            }
         }
 
     }
