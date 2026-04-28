@@ -19,6 +19,11 @@ public class Main {
                 System.out.println("Bravo tu as gagné !");
                 break;
             }
+            int essais = 0;
+
+            while(essais < 10) {
+                essais++;
+            }
         }
 
     }
