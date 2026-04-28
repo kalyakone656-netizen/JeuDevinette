@@ -15,8 +15,11 @@ public class Main {
             } else if(choix < nombreSecret) {
                 System.out.println("inferieur");
             }
+            if(choix == nombreSecret) {
+                System.out.println("Bravo tu as gagné !");
+                break;
+            }
+        }
 
-        }
-        }
     }
 }
